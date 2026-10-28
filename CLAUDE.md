@@ -5,7 +5,7 @@ Personal site + e-poster page for **Elton Ostetti** (PhD Student, Butantan Insti
 
 Elton's printed business card (for a scientific conference in Japan) has a QR code pointing to the site root. **The URL must never change** — don't rename the repo, don't move the page to a subpath. The site can grow later (publications, CV), but `index.html` at the root must always load.
 
-People scan the QR on their phone, so mobile is the primary target. **The e-poster is withheld for now** (see Rules): the page only says it will be available soon.
+People scan the QR on their phone and see the e-poster, so mobile is the primary target.
 
 ## Repo
 - Remote: `https://github.com/0stetti/0stetti.github.io.git`
@@ -15,7 +15,7 @@ People scan the QR on their phone, so mobile is the primary target. **The e-post
 ## Your task
 1. Clone the repo (or init and add the remote if it's empty).
 2. Copy the site files from this folder to the repo root: `index.html`, `support.js`, `CLAUDE.md`, `.nojekyll`, the icons and `og.png`. **Never copy `_nao-publicar/`** or anything in it.
-3. Only add `poster.jpg` / `poster.pdf` when Elton explicitly says the poster can be published.
+3. Copy `poster.jpg` / `poster.pdf` too (they are published again since 2026-10-28).
 4. Commit and push to `main`.
 5. Make sure GitHub Pages is on (see above). With the `gh` CLI:
    `gh api -X POST repos/0stetti/0stetti.github.io/pages -f "source[branch]=main" -f "source[path]=/"` (if it's already on, this returns an error you can ignore).
@@ -30,7 +30,7 @@ People scan the QR on their phone, so mobile is the primary target. **The e-post
 
 ## Page structure
 1. **Hero (white)**: name in Gloock, katakana エルトン・オステッチ (Noto Sans JP; the spelling is confirmed, don't change it), "PhD Student", list of specialties, and a "View e-poster" button. The background is a field of ATCG letters at low opacity; a B-DNA double helix (pitch 1.7× diameter, 10.5 bp per turn, unequal grooves) runs through it, drawn by brighter letters. The helix turns slowly (`TURN_SECONDS` at the top of the logic script): the letters stay put and `tick()` relights the ones in the helix band directly in the DOM, outside React, pausing when the section is off screen, while the poster viewer is open, or under `prefers-reduced-motion`. Letter brightness is `color: rgba(…)`, **not** `opacity` — per-letter opacity made each frame repaint a few thousand layers and dropped desktop to ~4 fps.
-2. **E-poster**: for now only the heading "The e-poster will be available soon." The poster logic is still in place: once `poster.jpg` / `poster.pdf` exist, the image, Full screen viewer (tap to zoom) and Download PDF button appear on their own. Title, authors and conference were removed and must be written back when the poster is released.
+2. **E-poster**: title, authors (taken from the poster, in its initials style), buttons (Full screen / Download PDF / DOI) and the poster image. Tapping the image opens a full-screen viewer; tapping again zooms in. The conference line is left out until Elton gives its name and city.
 3. **About (white)**: short bio (research on UCOEs, bench + code, own bioinformatics tools). Elton chose not to name personal projects or list publications here.
 4. **Contact (black)**: same idea in negative, with 0/1 characters; shows email, profile links as plain text (ORCID, Lattes, LinkedIn) and affiliations. If you add content here, check that `footH` in the logic still covers the section height, or the 0/1 background stops short.
 
@@ -50,5 +50,5 @@ The visual style copies the business card: black and white only, Gloock + Jost L
 ## Rules
 - Keep the styles inline (that's how this format works); don't add a stylesheet or a build tool.
 - Never change the site URL or the katakana.
-- Don't publish the poster — image, PDF, title, authors or results — until Elton explicitly says it's cleared. `_nao-publicar/` holds local-only files and must never reach the repo, which is public.
+- `_nao-publicar/` holds local-only files (backups) and must never reach the repo, which is public.
 - No emoji-capable symbols (↗ ↘ ↔ ▶ ✓ ★ …): iPhones render them as colour emoji. The ↓ (U+2193) in the hero button is safe; for anything else, use plain text.
