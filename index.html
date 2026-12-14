@@ -221,7 +221,7 @@ const WORK = [
     stack: 'Next.js · TypeScript · FastAPI · Python · Supabase · LLM assistant · CI with 1,800+ automated tests',
     shots: VETRYX_SHOTS },
   { kind: 'Genomics pipeline · PhD thesis', title: 'UCOE discovery pipeline',
-    text: 'A two-phase Python pipeline that screens the human genome (hg38) for new ubiquitous chromatin opening elements. Phase I filters regions with multi-tissue ENCODE data (bidirectional housekeeping promoters, CpG islands, histone marks, DNase-seq, WGBS methylation); Phase II ranks candidates by multivariate similarity to known UCOEs, with leave-one-out validation, sensitivity analysis and DNA structural features. Result: 599 candidates.',
+    text: 'A two-phase Python pipeline that screens the human genome (hg38) for new ubiquitous chromatin opening elements. Phase I filters regions with multi-tissue ENCODE data (bidirectional housekeeping promoters, CpG islands, histone marks, DNase-seq, WGBS methylation); Phase II ranks candidates by multivariate similarity to known UCOEs, with leave-one-out validation, sensitivity analysis and DNA structural features. Result: 599 candidates. Registered as software with INPI.',
     stack: 'Python · pandas · NumPy · SciPy · scikit-learn · pyBigWig · pybedtools · bedtools · samtools · ENCODE' },
   { kind: 'Interactive data app', title: 'UCOE Atlas',
     text: 'A web app for exploring the 599 UCOE candidates: scores, chromatin accessibility, conservation (phastCons), CpG islands and ETS motifs per candidate, compared against known UCOEs and controls.',
@@ -232,7 +232,7 @@ const WORK = [
     stack: 'Python · Streamlit · NumPy',
     link: 'https://github.com/0stetti/sesca-cd-predictor', linkLabel: 'Code' },
   { kind: 'Molecular biology tool', title: 'BioSpark',
-    text: 'An in silico restriction digest and PCR simulator, with overhangs and multiple cut sites, in English and Portuguese.',
+    text: 'An in silico restriction digest and PCR simulator, with overhangs and multiple cut sites, in English and Portuguese. Registered as software with INPI as BioSpark Studio.',
     stack: 'Python · Biopython · Streamlit · Plotly',
     link: 'https://github.com/0stetti/BioSpark', linkLabel: 'Code' },
   { kind: 'Protein engineering · BSc thesis', title: 'Bispecific antibody against HIV-1',
@@ -243,22 +243,22 @@ const WORK = [
 const CV_SUMMARY = 'PhD student in biotechnology working at the intersection of gene regulation, genomics and AI. I analyse large genomic and epigenomic datasets, work with deep learning models of the genome such as AlphaGenome 2, and build bioinformatics tools, pipelines and workflows, from genome-wide epigenomic screens to full web applications, and I use LLMs and AI coding agents every day in research. Trained at the bench too: molecular cloning, vector design and recombinant protein expression.';
 const CV = [
   { label: 'Education', items: [
-    { when: 'Present', what: 'PhD in Biotechnology', where: 'University of São Paulo and Butantan Institute, São Paulo. FAPESP fellowship. Advisors: Ana Maria Moro, Tânia Maria Manieri.',
+    { when: '2024 to present', what: 'PhD in Biotechnology', where: 'Interunit Graduate Program in Biotechnology, University of São Paulo, with the Butantan Institute. FAPESP fellowship. Advisors: Ana Maria Moro, Tânia Maria Manieri.',
       notes: ['Thesis: genome-wide discovery of ubiquitous chromatin opening elements (UCOEs) and the sequence grammar that defines them, toward synthetic UCOEs for therapeutic protein production.'] },
     { when: 'Present', what: 'MBA in Software Engineering', where: 'University of São Paulo (USP/Esalq).' },
     { when: '2020 to 2024', what: 'BSc in Biotechnology', where: 'State University of Londrina (UEL), Brazil.' },
-    { when: '2024', what: 'Undergraduate exchange', where: 'University of Santiago de Compostela, Spain. Fundação Araucária / SETI scholarship.' },
+    { when: '2024', what: 'Undergraduate exchange', where: 'University of Santiago de Compostela, Spain. Fundação Araucária scholarship. Undergraduate thesis on the in silico design of a bispecific antibody against HIV-1.' },
     { when: '2013 to 2017', what: 'Undergraduate studies in Computer Engineering (not completed)', where: 'Four years of coursework in programming, algorithms and computer systems.' },
   ] },
   { label: 'Research', items: [
-    { when: 'Present', what: 'Doctoral research, Biopharmaceuticals Laboratory', where: 'Butantan Institute / University of São Paulo',
+    { when: '2024 to present', what: 'Doctoral research, Biopharmaceuticals Laboratory', where: 'Butantan Institute / University of São Paulo',
       notes: [
         'Built a two-phase pipeline integrating ENCODE epigenomic data (histone marks, DNase-seq, WGBS, CpG islands) that found 599 candidate UCOEs in the human genome.',
         'Analyses of sequence grammar, conservation, k-mers and DNA structural properties.',
         'Hands-on experience with AlphaGenome 2: running variant and sequence predictions and analysing its outputs (chromatin accessibility, histone marks, expression) to score and prioritise candidate regulatory elements.',
         'Bench work: expression vector construction, molecular cloning and recombinant protein expression.',
       ] },
-    { when: '2023', what: 'Internship in molecular biology and recombinant antibody engineering', where: 'Butantan Institute',
+    { when: 'Aug to Dec 2023', what: 'Internship in molecular biology and recombinant antibody engineering', where: 'Butantan Institute',
       notes: ['Cloning, expression and purification of recombinant proteins.'] },
   ] },
   { label: 'AI and software', items: [
@@ -270,10 +270,20 @@ const CV = [
       ] },
     { when: 'Skills', what: 'Data analysis, Python, TypeScript, SQL', where: 'Genomic and epigenomic data (ChIP-seq, DNase-seq, WGBS, BigWig/BED), statistics and multivariate analysis, data visualisation, AlphaGenome 2, pandas, NumPy, SciPy, scikit-learn, Biopython, pyBigWig, pybedtools, Plotly, Streamlit, FastAPI, Next.js, Supabase/PostgreSQL, Git, CI, automated testing, bedtools, samtools.' },
   ] },
+  { label: 'Registered software', items: [
+    { when: '2026', what: 'UCOE Pipeline: Computational Discovery and Characterization of Ubiquitous Chromatin Opening Elements in the Human Genome', where: 'Software registration BR512026002088-3, INPI (Brazilian Patent and Trademark Office). E. R. S. Ostetti, A. M. Moro, T. M. Manieri. Funding: FAPESP.' },
+    { when: '2026', what: 'BioSpark Studio: in silico restriction digest and PCR simulator', where: 'Software registration BR512026001070-5, INPI. E. R. S. Ostetti, T. M. Manieri, A. M. Moro. Funding: Butantan Institute, FAPESP.' },
+  ] },
+  { label: 'Courses', items: [
+    { when: '2026', what: 'GCI World: Introduction to Data Science and Machine Learning', where: 'University of Tokyo (40 h)' },
+    { when: '2026', what: 'Introduction to Genomic Technologies', where: 'Johns Hopkins University (20 h)' },
+    { when: '2023', what: 'X Summer Course in Immunology', where: 'University of São Paulo (80 h)' },
+  ] },
   { label: 'Presentations', items: [
     { when: '2026', what: 'Genome-wide identification of 599 candidate ubiquitous chromatin opening elements and the sequence grammar that defines them', where: 'Poster, Tokyo, Japan. E. R. S. Ostetti, T. M. Manieri, A. M. Moro.' },
     { when: '2023', what: 'An experimental therapy based on CRISPR-Cas9 as a potential cure for chronic HIV infection', where: 'E. R. S. Ostetti, M. P. Pombo. doi:10.13140/RG.2.2.18168.25609' },
-    { when: '2022 to 2023', what: 'Nine further abstracts and talks', where: 'HIV-1 vertical transmission, in silico HIV-1 capsid inhibitors, fungal fermentation, bioethics. Full list on Lattes.' },
+    { when: '2025', what: 'Construction and validation of an expression vector containing DsRed2 as a transfection control', where: 'XXIV Annual Scientific Meeting, Butantan Institute.' },
+    { when: '2021 to 2023', what: 'Eleven further abstracts and talks', where: 'HIV-1 vertical transmission, in silico HIV-1 capsid inhibitors, fungal fermentation, bioethics. Full list on Lattes.' },
   ] },
   { label: 'Awards', items: [
     { when: '2023', what: 'Best Research Project', where: 'X Summer Course in Immunology, University of São Paulo' },
